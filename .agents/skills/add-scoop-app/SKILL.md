@@ -54,10 +54,18 @@ scoop install .\bucket\<pkg>.json
 
 ## 5. Confirm, Uninstall & Commit
 
-**Ask the user for confirmation** before uninstalling and committing. Once confirmed:
+**Ask the user for confirmation** before uninstalling and committing (and whether to push and reinstall from the bucket). Once confirmed:
 
 ```powershell
 scoop uninstall <pkg>
 git add bucket/<pkg>.json
 git commit -m "<pkg>: Add version <version>"
+```
+
+If the user asks to reinstall after committing, push to the remote repo, run `scoop update`, and install from the registered bucket (not from `.\bucket\<pkg>.json`):
+
+```powershell
+git push
+scoop update
+scoop install <bucket>/<pkg>  # e.g., 0b1000/<pkg>
 ```
