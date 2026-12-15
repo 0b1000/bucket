@@ -1,12 +1,12 @@
 {
-    "version": "3.2.2",
+    "version": "3.4.2",
     "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows",
     "homepage": "https://github.com/isaac-btw/AmericasLauncher",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/isaac-btw/AmericasLauncher/releases/download/v3.2.2/AmericasLauncher-v3.2.2-win-x64.zip",
-            "hash": "9bc1cb24b3eb5a44a88cb3d43e7bcd9cb6fea0f1069cb8db0b9584b8620c8d5b"
+            "url": "https://github.com/isaac-btw/AmericasLauncher/releases/download/v3.4.2/AmericasLauncher-v3.4.2-win-x64.zip",
+            "hash": "5610a4a322af4d536a36af9fbedf7b0dedeb76a351434e438a6e6b6e27f2f6b8"
         }
     },
     "persist": "Data",
