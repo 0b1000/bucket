@@ -1,6 +1,6 @@
 {
     "version": "1.7.13",
-    "description": "Bilibili Downloader. 一个命令行式哔哩哔哩下载器.",
+    "description": "A command-line Bilibili downloader",
     "homepage": "https://github.com/aliveranme/BBDown",
     "license": "MIT",
     "architecture": {
