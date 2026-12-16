@@ -1,0 +1,31 @@
+{
+    "version": "0.66.0",
+    "description": "An open-source parametric 3D CAD application built in pure Rust",
+    "homepage": "https://solidcraft.io",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.66.0/solidcraft-windows-x86-portable.zip",
+            "hash": "bf8ac2c8301636d9d496dc4e92e76657f4bd93a56af0be67ee7e77e15886cfa5",
+            "extract_dir": "solidcraft-0.66.0-windows-x86-portable"
+        }
+    },
+    "bin": "solidcraft-cli.exe",
+    "shortcuts": [
+        [
+            "solidcraft.exe",
+            "SolidCraft"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/tangency-labs/solidcraft"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/tangency-labs/solidcraft/releases/download/v$version/solidcraft-windows-x86-portable.zip",
+                "extract_dir": "solidcraft-$version-windows-x86-portable"
+            }
+        }
+    }
+}
